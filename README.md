@@ -54,6 +54,13 @@ databricks-ecommerce-lakehouse/
 │   │   └── 03_gold.sql
 │   └── 03_check/
 │       └── reconciliation.sql
+|__ datasets/
+│   ├── brands/
+│   ├── category/
+│   ├── customers/
+│   ├── date/
+│   ├── order_items/
+│   └── products/
 ├── docs/
 │   ├── naming_conventions.md
 │   ├── data_catalog.md
