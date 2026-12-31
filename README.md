@@ -43,12 +43,6 @@ The pipeline is organized into three Unity Catalog schemas inside `ecommerce_lh`
 
 ```text
 databricks-ecommerce-lakehouse/
-├── docs/
-│   ├── naming_conventions.md
-│   ├── data_catalog.md
-│   ├── star_schema_erd.png
-│   ├── Integration_model.png
-│   └── pipeline_dag.png
 ├── 1_sdp_sql/
 │   ├── 00_setup/
 │   │   └── init_lakehouse.ipynb
@@ -60,7 +54,12 @@ databricks-ecommerce-lakehouse/
 │   │   └── 03_gold.sql
 │   └── 03_check/
 │       └── reconciliation.sql
-├── .gitignore
+├── docs/
+│   ├── naming_conventions.md
+│   ├── data_catalog.md
+│   ├── star_schema_erd.png
+│   ├── Integration_model.png
+│   └── pipeline_dag.png
 └── README.md
 ```
 
